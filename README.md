@@ -357,4 +357,4 @@ The five `smoke-test` scripts use the running app from start to finish, 236 chec
 
 The models learned from public research data without names: the UCI Machine Learning Repository, the University of Edinburgh, the Open-Source Psychometrics Project and MedMNIST. The sample scans come from MedMNIST, TN5000, BUSI and BRISC. Every source and its licence is listed in [model-training/data/README.md](model-training/data/README.md) and [sample-data/scans/README.md](sample-data/scans/README.md).
 
-The code has the MIT licence, see [LICENSE](LICENSE).
+
