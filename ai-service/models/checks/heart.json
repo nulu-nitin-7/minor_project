@@ -1,0 +1,265 @@
+{
+  "id": "heart",
+  "algorithm": "Logistic regression",
+  "source": {
+    "title": "Z-Alizadeh Sani heart disease data",
+    "link": "https://doi.org/10.24432/C5Q31T",
+    "licence": "CC BY 4.0"
+  },
+  "test": {
+    "people": 61,
+    "correct": 51,
+    "accuracy": 0.8361,
+    "with": 43,
+    "found": 38,
+    "without": 18,
+    "cleared": 13,
+    "auc": 0.9225
+  },
+  "repeated": {
+    "accuracy": 0.8638,
+    "found": 0.861,
+    "cleared": 0.8709,
+    "AUC": 0.9357,
+    "rounds": 100
+  },
+  "average": 0.6437,
+  "trainedOn": 242,
+  "questions": [
+    "chest_pain",
+    "age",
+    "male",
+    "diabetes",
+    "high_blood_pressure",
+    "smoker",
+    "family_history",
+    "systolic",
+    "pulse",
+    "q_wave",
+    "st_elevation",
+    "t_inversion",
+    "glucose",
+    "triglycerides",
+    "esr",
+    "wbc"
+  ],
+  "ranges": {
+    "chest_pain": [
+      0.0,
+      3.0
+    ],
+    "age": [
+      30.0,
+      86.0
+    ],
+    "male": [
+      0.0,
+      1.0
+    ],
+    "diabetes": [
+      0.0,
+      1.0
+    ],
+    "high_blood_pressure": [
+      0.0,
+      1.0
+    ],
+    "smoker": [
+      0.0,
+      1.0
+    ],
+    "family_history": [
+      0.0,
+      1.0
+    ],
+    "systolic": [
+      90.0,
+      180.0
+    ],
+    "pulse": [
+      60.0,
+      110.0
+    ],
+    "q_wave": [
+      0.0,
+      1.0
+    ],
+    "st_elevation": [
+      0.0,
+      1.0
+    ],
+    "t_inversion": [
+      0.0,
+      1.0
+    ],
+    "glucose": [
+      62.0,
+      400.0
+    ],
+    "triglycerides": [
+      37.0,
+      1050.0
+    ],
+    "esr": [
+      1.0,
+      90.0
+    ],
+    "wbc": [
+      3.7,
+      18.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "chest_pain": 14.6,
+    "age": 8.5,
+    "male": 5.4,
+    "diabetes": 4.4,
+    "high_blood_pressure": 3.9,
+    "smoker": 1.9,
+    "family_history": 3.4,
+    "systolic": 3.3,
+    "pulse": 3.9,
+    "q_wave": 2.0,
+    "st_elevation": 0.8,
+    "t_inversion": 5.7,
+    "glucose": 3.0,
+    "triglycerides": 4.7,
+    "esr": 6.0,
+    "wbc": 1.6
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 0.9991,
+      "answers": {
+        "chest_pain": 3.0,
+        "age": 46.0,
+        "male": 1.0,
+        "diabetes": 1.0,
+        "high_blood_pressure": 1.0,
+        "smoker": 0.0,
+        "family_history": 0.0,
+        "systolic": 130.0,
+        "pulse": 70.0,
+        "q_wave": 1.0,
+        "st_elevation": 1.0,
+        "t_inversion": 1.0,
+        "glucose": 153.0,
+        "triglycerides": 204.0,
+        "esr": 22.0,
+        "wbc": 8.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.8979,
+      "answers": {
+        "chest_pain": 0.0,
+        "age": 69.0,
+        "male": 0.0,
+        "diabetes": 1.0,
+        "high_blood_pressure": 0.0,
+        "smoker": 0.0,
+        "family_history": 1.0,
+        "systolic": 120.0,
+        "pulse": 86.0,
+        "q_wave": 0.0,
+        "st_elevation": 0.0,
+        "t_inversion": 0.0,
+        "glucose": 171.0,
+        "triglycerides": 106.0,
+        "esr": 29.0,
+        "wbc": 9.3
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.9847,
+      "answers": {
+        "chest_pain": 3.0,
+        "age": 55.0,
+        "male": 0.0,
+        "diabetes": 1.0,
+        "high_blood_pressure": 1.0,
+        "smoker": 0.0,
+        "family_history": 0.0,
+        "systolic": 150.0,
+        "pulse": 80.0,
+        "q_wave": 1.0,
+        "st_elevation": 0.0,
+        "t_inversion": 0.0,
+        "glucose": 153.0,
+        "triglycerides": 115.0,
+        "esr": 30.0,
+        "wbc": 10.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.1861,
+      "answers": {
+        "chest_pain": 2.0,
+        "age": 42.0,
+        "male": 1.0,
+        "diabetes": 0.0,
+        "high_blood_pressure": 0.0,
+        "smoker": 0.0,
+        "family_history": 1.0,
+        "systolic": 120.0,
+        "pulse": 70.0,
+        "q_wave": 0.0,
+        "st_elevation": 0.0,
+        "t_inversion": 0.0,
+        "glucose": 202.0,
+        "triglycerides": 204.0,
+        "esr": 3.0,
+        "wbc": 8.4
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.3907,
+      "answers": {
+        "chest_pain": 3.0,
+        "age": 48.0,
+        "male": 0.0,
+        "diabetes": 0.0,
+        "high_blood_pressure": 0.0,
+        "smoker": 0.0,
+        "family_history": 0.0,
+        "systolic": 120.0,
+        "pulse": 80.0,
+        "q_wave": 0.0,
+        "st_elevation": 0.0,
+        "t_inversion": 0.0,
+        "glucose": 140.0,
+        "triglycerides": 46.0,
+        "esr": 67.0,
+        "wbc": 6.4
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.1296,
+      "answers": {
+        "chest_pain": 2.0,
+        "age": 45.0,
+        "male": 1.0,
+        "diabetes": 0.0,
+        "high_blood_pressure": 0.0,
+        "smoker": 1.0,
+        "family_history": 0.0,
+        "systolic": 130.0,
+        "pulse": 70.0,
+        "q_wave": 0.0,
+        "st_elevation": 0.0,
+        "t_inversion": 1.0,
+        "glucose": 77.0,
+        "triglycerides": 159.0,
+        "esr": 3.0,
+        "wbc": 6.8
+      }
+    }
+  ]
+}

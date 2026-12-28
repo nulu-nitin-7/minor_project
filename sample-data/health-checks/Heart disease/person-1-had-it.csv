@@ -1,0 +1,17 @@
+﻿question,answer,what the website asks,the answer in words
+age,46,How old are you?,46 years
+male,1,What is your sex?,Male
+chest_pain,3,Do you get chest pain?,"Yes, and all three fit"
+high_blood_pressure,1,Do you have high blood pressure?,Yes
+diabetes,1,Do you have diabetes?,Yes
+smoker,0,Do you smoke?,No
+family_history,0,Does heart disease run in your family?,No
+systolic,130,"Blood pressure, upper number",130 mmHg
+pulse,70,Pulse at rest,70 beats a minute
+q_wave,1,Does the ECG report mention Q waves?,Yes
+st_elevation,1,Does it mention ST elevation?,Yes
+t_inversion,1,Does it mention T wave inversion?,Yes
+glucose,153,Fasting glucose,153 mg/dL
+triglycerides,204,Triglycerides,204 mg/dL
+esr,22,ESR,22 mm/hour
+wbc,8,White blood cells,8 thousand per µL

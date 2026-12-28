@@ -1,0 +1,24 @@
+# Libraries for the training notebooks. The website does not need these.
+# Set up:  see README.md in this folder.
+
+numpy>=2.0
+pandas>=3.0
+scipy>=1.14
+matplotlib>=3.10
+openpyxl>=3.1
+shap>=0.50
+
+# Keep this the same as in ai-service/requirements.txt: the website loads the
+# models these notebooks save, and scikit-learn only promises that to work
+# between equal versions.
+scikit-learn==1.10.0
+
+# The chest X-ray notebook. Same versions as ai-service/requirements-imaging.txt.
+tensorflow>=2.19,<3
+keras>=3.12,<3.16
+pillow>=11.1
+
+# Running the notebooks (VS Code uses ipykernel; nbconvert runs them from a terminal).
+ipykernel>=7
+nbformat>=5.10
+nbconvert>=7.17

@@ -1,0 +1,10 @@
+# Optional: scan analysis (app/services/thyroid.py and tumour.py).
+# Kept apart from requirements.txt because TensorFlow is far larger than
+# everything else combined. Without it the rest of the service runs normally and
+# scans report that analysis is unavailable.
+# TensorFlow has no wheels for Python 3.14 yet: use Python 3.12 or 3.13.
+tensorflow>=2.19,<3
+# Do not raise this limit without checking scores: Keras 3.16.0 loads the thyroid
+# model without an error but scores it wrongly. 3.12 to 3.15 were checked. The
+# service also verifies each model when it loads it (see imaging.py).
+keras>=3.12,<3.16

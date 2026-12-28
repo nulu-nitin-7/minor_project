@@ -1,0 +1,157 @@
+{
+  "id": "anxiety",
+  "algorithm": "Logistic regression",
+  "source": {
+    "title": "DASS answers, Open-Source Psychometrics Project",
+    "link": "https://openpsychometrics.org/_rawdata/",
+    "licence": "Published for public use"
+  },
+  "test": {
+    "people": 6916,
+    "correct": 6471,
+    "accuracy": 0.9357,
+    "with": 4731,
+    "found": 4548,
+    "without": 2185,
+    "cleared": 1923,
+    "auc": 0.9851
+  },
+  "repeated": {
+    "accuracy": 0.9313,
+    "found": 0.9546,
+    "cleared": 0.8811,
+    "AUC": 0.9831,
+    "rounds": 20
+  },
+  "average": 0.7303,
+  "trainedOn": 27660,
+  "questions": [
+    "dry_mouth",
+    "breathing_difficulty",
+    "trembling",
+    "fear_of_panicking",
+    "close_to_panic",
+    "noticed_heartbeat",
+    "scared_without_reason"
+  ],
+  "ranges": {
+    "dry_mouth": [
+      0.0,
+      3.0
+    ],
+    "breathing_difficulty": [
+      0.0,
+      3.0
+    ],
+    "trembling": [
+      0.0,
+      3.0
+    ],
+    "fear_of_panicking": [
+      0.0,
+      3.0
+    ],
+    "close_to_panic": [
+      0.0,
+      3.0
+    ],
+    "noticed_heartbeat": [
+      0.0,
+      3.0
+    ],
+    "scared_without_reason": [
+      0.0,
+      3.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "dry_mouth": 5.3,
+    "breathing_difficulty": 5.6,
+    "trembling": 6.3,
+    "fear_of_panicking": 9.5,
+    "close_to_panic": 7.3,
+    "noticed_heartbeat": 5.3,
+    "scared_without_reason": 7.4
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "dry_mouth": 3.0,
+        "breathing_difficulty": 2.0,
+        "trembling": 3.0,
+        "fear_of_panicking": 3.0,
+        "close_to_panic": 3.0,
+        "noticed_heartbeat": 2.0,
+        "scared_without_reason": 3.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.8542,
+      "answers": {
+        "dry_mouth": 0.0,
+        "breathing_difficulty": 0.0,
+        "trembling": 0.0,
+        "fear_of_panicking": 3.0,
+        "close_to_panic": 2.0,
+        "noticed_heartbeat": 0.0,
+        "scared_without_reason": 1.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "dry_mouth": 1.0,
+        "breathing_difficulty": 1.0,
+        "trembling": 2.0,
+        "fear_of_panicking": 2.0,
+        "close_to_panic": 3.0,
+        "noticed_heartbeat": 2.0,
+        "scared_without_reason": 3.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0398,
+      "answers": {
+        "dry_mouth": 0.0,
+        "breathing_difficulty": 0.0,
+        "trembling": 0.0,
+        "fear_of_panicking": 0.0,
+        "close_to_panic": 0.0,
+        "noticed_heartbeat": 1.0,
+        "scared_without_reason": 1.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0156,
+      "answers": {
+        "dry_mouth": 0.0,
+        "breathing_difficulty": 0.0,
+        "trembling": 1.0,
+        "fear_of_panicking": 0.0,
+        "close_to_panic": 0.0,
+        "noticed_heartbeat": 0.0,
+        "scared_without_reason": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0128,
+      "answers": {
+        "dry_mouth": 0.0,
+        "breathing_difficulty": 0.0,
+        "trembling": 0.0,
+        "fear_of_panicking": 0.0,
+        "close_to_panic": 0.0,
+        "noticed_heartbeat": 1.0,
+        "scared_without_reason": 0.0
+      }
+    }
+  ]
+}

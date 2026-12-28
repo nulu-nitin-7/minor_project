@@ -1,0 +1,14 @@
+﻿question,answer,what the website asks,the answer in words
+age,45,How old are you?,45 years
+obesity,0,Are you very overweight?,No
+urinates_often,0,Do you pass urine much more often than you used to?,No
+very_thirsty,0,Are you unusually thirsty?,No
+very_hungry,0,Are you unusually hungry?,No
+sudden_weight_loss,0,Have you lost weight without trying?,No
+blurred_vision,1,Is your sight blurred at times?,Yes
+weakness,0,Do you feel weak or tired all the time?,No
+partial_weakness,1,"Is an arm, a leg or one side of your body weaker than usual?",Yes
+thrush,0,Have you had genital thrush?,No
+irritability,0,Are you more irritable than usual?,No
+muscle_stiffness,0,Are your muscles stiff?,No
+hair_loss,0,Are you losing hair?,No

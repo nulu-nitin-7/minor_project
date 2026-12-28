@@ -1,0 +1,157 @@
+{
+  "id": "depression",
+  "algorithm": "Logistic regression",
+  "source": {
+    "title": "DASS answers, Open-Source Psychometrics Project",
+    "link": "https://openpsychometrics.org/_rawdata/",
+    "licence": "Published for public use"
+  },
+  "test": {
+    "people": 6916,
+    "correct": 6609,
+    "accuracy": 0.9556,
+    "with": 4700,
+    "found": 4578,
+    "without": 2216,
+    "cleared": 2031,
+    "auc": 0.9917
+  },
+  "repeated": {
+    "accuracy": 0.9544,
+    "found": 0.9729,
+    "cleared": 0.9151,
+    "AUC": 0.9917,
+    "rounds": 20
+  },
+  "average": 0.73,
+  "trainedOn": 27660,
+  "questions": [
+    "no_positive_feeling",
+    "no_initiative",
+    "nothing_to_look_forward_to",
+    "down_hearted",
+    "no_enthusiasm",
+    "not_worth_much",
+    "life_meaningless"
+  ],
+  "ranges": {
+    "no_positive_feeling": [
+      0.0,
+      3.0
+    ],
+    "no_initiative": [
+      0.0,
+      3.0
+    ],
+    "nothing_to_look_forward_to": [
+      0.0,
+      3.0
+    ],
+    "down_hearted": [
+      0.0,
+      3.0
+    ],
+    "no_enthusiasm": [
+      0.0,
+      3.0
+    ],
+    "not_worth_much": [
+      0.0,
+      3.0
+    ],
+    "life_meaningless": [
+      0.0,
+      3.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "no_positive_feeling": 5.2,
+    "no_initiative": 4.6,
+    "nothing_to_look_forward_to": 6.4,
+    "down_hearted": 5.7,
+    "no_enthusiasm": 4.8,
+    "not_worth_much": 7.6,
+    "life_meaningless": 7.6
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "no_positive_feeling": 2.0,
+        "no_initiative": 3.0,
+        "nothing_to_look_forward_to": 3.0,
+        "down_hearted": 3.0,
+        "no_enthusiasm": 2.0,
+        "not_worth_much": 3.0,
+        "life_meaningless": 3.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "no_positive_feeling": 2.0,
+        "no_initiative": 3.0,
+        "nothing_to_look_forward_to": 3.0,
+        "down_hearted": 3.0,
+        "no_enthusiasm": 1.0,
+        "not_worth_much": 2.0,
+        "life_meaningless": 3.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "no_positive_feeling": 3.0,
+        "no_initiative": 3.0,
+        "nothing_to_look_forward_to": 3.0,
+        "down_hearted": 2.0,
+        "no_enthusiasm": 2.0,
+        "not_worth_much": 3.0,
+        "life_meaningless": 3.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0621,
+      "answers": {
+        "no_positive_feeling": 1.0,
+        "no_initiative": 0.0,
+        "nothing_to_look_forward_to": 1.0,
+        "down_hearted": 1.0,
+        "no_enthusiasm": 1.0,
+        "not_worth_much": 0.0,
+        "life_meaningless": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0024,
+      "answers": {
+        "no_positive_feeling": 0.0,
+        "no_initiative": 0.0,
+        "nothing_to_look_forward_to": 0.0,
+        "down_hearted": 1.0,
+        "no_enthusiasm": 0.0,
+        "not_worth_much": 0.0,
+        "life_meaningless": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0177,
+      "answers": {
+        "no_positive_feeling": 0.0,
+        "no_initiative": 1.0,
+        "nothing_to_look_forward_to": 0.0,
+        "down_hearted": 1.0,
+        "no_enthusiasm": 1.0,
+        "not_worth_much": 0.0,
+        "life_meaningless": 0.0
+      }
+    }
+  ]
+}

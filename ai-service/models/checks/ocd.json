@@ -1,0 +1,289 @@
+{
+  "id": "ocd",
+  "algorithm": "Logistic regression",
+  "source": {
+    "title": "OCD survey, University of Edinburgh (Kirkham, Kr\u00f3l and Cao, 2024)",
+    "link": "https://doi.org/10.7488/ds/7661",
+    "licence": "CC BY 4.0"
+  },
+  "test": {
+    "people": 56,
+    "correct": 45,
+    "accuracy": 0.8036,
+    "with": 18,
+    "found": 10,
+    "without": 38,
+    "cleared": 35,
+    "auc": 0.867
+  },
+  "repeated": {
+    "accuracy": 0.8274,
+    "found": 0.668,
+    "cleared": 0.9022,
+    "AUC": 0.8792,
+    "rounds": 100
+  },
+  "average": 0.3347,
+  "trainedOn": 220,
+  "questions": [
+    "collects_things",
+    "checks_things",
+    "upset_by_disorder",
+    "needs_to_count",
+    "dislikes_touched_objects",
+    "cannot_control_thoughts",
+    "collects_unneeded",
+    "checks_doors",
+    "upset_by_rearranging",
+    "repeats_numbers",
+    "washes_when_contaminated",
+    "unpleasant_thoughts",
+    "cannot_throw_away",
+    "checks_taps_and_switches",
+    "needs_order",
+    "good_and_bad_numbers",
+    "washes_hands_often",
+    "nasty_thoughts"
+  ],
+  "ranges": {
+    "collects_things": [
+      0.0,
+      4.0
+    ],
+    "checks_things": [
+      0.0,
+      4.0
+    ],
+    "upset_by_disorder": [
+      0.0,
+      4.0
+    ],
+    "needs_to_count": [
+      0.0,
+      4.0
+    ],
+    "dislikes_touched_objects": [
+      0.0,
+      4.0
+    ],
+    "cannot_control_thoughts": [
+      0.0,
+      4.0
+    ],
+    "collects_unneeded": [
+      0.0,
+      4.0
+    ],
+    "checks_doors": [
+      0.0,
+      4.0
+    ],
+    "upset_by_rearranging": [
+      0.0,
+      4.0
+    ],
+    "repeats_numbers": [
+      0.0,
+      4.0
+    ],
+    "washes_when_contaminated": [
+      0.0,
+      4.0
+    ],
+    "unpleasant_thoughts": [
+      0.0,
+      4.0
+    ],
+    "cannot_throw_away": [
+      0.0,
+      4.0
+    ],
+    "checks_taps_and_switches": [
+      0.0,
+      4.0
+    ],
+    "needs_order": [
+      0.0,
+      4.0
+    ],
+    "good_and_bad_numbers": [
+      0.0,
+      4.0
+    ],
+    "washes_hands_often": [
+      0.0,
+      4.0
+    ],
+    "nasty_thoughts": [
+      0.0,
+      4.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "collects_things": 1.9,
+    "checks_things": 1.3,
+    "upset_by_disorder": 0.4,
+    "needs_to_count": 2.2,
+    "dislikes_touched_objects": 2.3,
+    "cannot_control_thoughts": 3.5,
+    "collects_unneeded": 2.3,
+    "checks_doors": 1.3,
+    "upset_by_rearranging": 0.5,
+    "repeats_numbers": 2.0,
+    "washes_when_contaminated": 2.1,
+    "unpleasant_thoughts": 3.5,
+    "cannot_throw_away": 2.5,
+    "checks_taps_and_switches": 1.4,
+    "needs_order": 0.4,
+    "good_and_bad_numbers": 2.1,
+    "washes_hands_often": 2.2,
+    "nasty_thoughts": 3.6
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 0.5561,
+      "answers": {
+        "collects_things": 1.0,
+        "checks_things": 3.0,
+        "upset_by_disorder": 3.0,
+        "needs_to_count": 3.0,
+        "dislikes_touched_objects": 2.0,
+        "cannot_control_thoughts": 3.0,
+        "collects_unneeded": 4.0,
+        "checks_doors": 3.0,
+        "upset_by_rearranging": 4.0,
+        "repeats_numbers": 2.0,
+        "washes_when_contaminated": 2.0,
+        "unpleasant_thoughts": 3.0,
+        "cannot_throw_away": 4.0,
+        "checks_taps_and_switches": 3.0,
+        "needs_order": 3.0,
+        "good_and_bad_numbers": 1.0,
+        "washes_hands_often": 3.0,
+        "nasty_thoughts": 3.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.713,
+      "answers": {
+        "collects_things": 1.0,
+        "checks_things": 3.0,
+        "upset_by_disorder": 0.0,
+        "needs_to_count": 4.0,
+        "dislikes_touched_objects": 1.0,
+        "cannot_control_thoughts": 2.0,
+        "collects_unneeded": 1.0,
+        "checks_doors": 3.0,
+        "upset_by_rearranging": 0.0,
+        "repeats_numbers": 4.0,
+        "washes_when_contaminated": 1.0,
+        "unpleasant_thoughts": 3.0,
+        "cannot_throw_away": 1.0,
+        "checks_taps_and_switches": 3.0,
+        "needs_order": 1.0,
+        "good_and_bad_numbers": 4.0,
+        "washes_hands_often": 0.0,
+        "nasty_thoughts": 2.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.6914,
+      "answers": {
+        "collects_things": 0.0,
+        "checks_things": 2.0,
+        "upset_by_disorder": 1.0,
+        "needs_to_count": 0.0,
+        "dislikes_touched_objects": 0.0,
+        "cannot_control_thoughts": 4.0,
+        "collects_unneeded": 0.0,
+        "checks_doors": 1.0,
+        "upset_by_rearranging": 2.0,
+        "repeats_numbers": 2.0,
+        "washes_when_contaminated": 1.0,
+        "unpleasant_thoughts": 4.0,
+        "cannot_throw_away": 1.0,
+        "checks_taps_and_switches": 2.0,
+        "needs_order": 2.0,
+        "good_and_bad_numbers": 1.0,
+        "washes_hands_often": 1.0,
+        "nasty_thoughts": 4.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.1684,
+      "answers": {
+        "collects_things": 1.0,
+        "checks_things": 0.0,
+        "upset_by_disorder": 2.0,
+        "needs_to_count": 0.0,
+        "dislikes_touched_objects": 1.0,
+        "cannot_control_thoughts": 1.0,
+        "collects_unneeded": 2.0,
+        "checks_doors": 3.0,
+        "upset_by_rearranging": 1.0,
+        "repeats_numbers": 0.0,
+        "washes_when_contaminated": 1.0,
+        "unpleasant_thoughts": 1.0,
+        "cannot_throw_away": 1.0,
+        "checks_taps_and_switches": 2.0,
+        "needs_order": 1.0,
+        "good_and_bad_numbers": 0.0,
+        "washes_hands_often": 0.0,
+        "nasty_thoughts": 1.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.1114,
+      "answers": {
+        "collects_things": 0.0,
+        "checks_things": 1.0,
+        "upset_by_disorder": 0.0,
+        "needs_to_count": 0.0,
+        "dislikes_touched_objects": 0.0,
+        "cannot_control_thoughts": 2.0,
+        "collects_unneeded": 1.0,
+        "checks_doors": 0.0,
+        "upset_by_rearranging": 0.0,
+        "repeats_numbers": 0.0,
+        "washes_when_contaminated": 0.0,
+        "unpleasant_thoughts": 0.0,
+        "cannot_throw_away": 2.0,
+        "checks_taps_and_switches": 0.0,
+        "needs_order": 0.0,
+        "good_and_bad_numbers": 0.0,
+        "washes_hands_often": 0.0,
+        "nasty_thoughts": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.3702,
+      "answers": {
+        "collects_things": 3.0,
+        "checks_things": 1.0,
+        "upset_by_disorder": 2.0,
+        "needs_to_count": 2.0,
+        "dislikes_touched_objects": 2.0,
+        "cannot_control_thoughts": 1.0,
+        "collects_unneeded": 1.0,
+        "checks_doors": 2.0,
+        "upset_by_rearranging": 2.0,
+        "repeats_numbers": 1.0,
+        "washes_when_contaminated": 1.0,
+        "unpleasant_thoughts": 3.0,
+        "cannot_throw_away": 1.0,
+        "checks_taps_and_switches": 3.0,
+        "needs_order": 2.0,
+        "good_and_bad_numbers": 4.0,
+        "washes_hands_often": 1.0,
+        "nasty_thoughts": 0.0
+      }
+    }
+  ]
+}

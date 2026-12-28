@@ -1,0 +1,361 @@
+@import "tailwindcss";
+
+/* The in-app theme toggle sets .dark on <html>; make every dark: utility follow it (not the OS). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Health Buddy design system.
+ *
+ * Quiet, opaque surfaces on a mist canvas. Depth comes from the difference in
+ * tone between canvas and surface, not from borders, blur or shadow. One accent
+ * (lagoon). Status colours are muted on purpose: a flagged result should be easy
+ * to find without looking like an alarm.
+ */
+
+:root {
+  /* Accent */
+  --primary: #0e6660;
+  --primary-dark: #0a4d49;
+  --primary-light: #379b91;
+  --primary-ink: #0b4f4a;
+  --primary-soft: #d9ece7;
+  --primary-line: #b4d6cf;
+  --on-primary: #ffffff;
+
+  /* Deep field: the one large dark area on a page */
+  --deep: #0c4a47;
+  --deep-soft: #17605b;
+  --on-deep: #f3fbf9;
+  --on-deep-soft: #bfdcd6;
+
+  /* Companion tints for large quiet areas */
+  --sky: #dfeaf5;
+  --sky-ink: #234a6d;
+
+  /* Surfaces and text */
+  --ink: #12312f;
+  --ink-soft: #33504d;
+  --muted: #4c6562;
+  --faint: #596f6c;
+  --line: #dbe6e3;
+  --line-strong: #758f89;
+  --line-soft: #e8f0ee;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --canvas: #e9f2ef;
+  --sunken: #f0f6f4;
+
+  /* Clinical status */
+  --normal: #2a7042;
+  --normal-soft: #e3f1e5;
+  --normal-line: #bfdcc5;
+  --high: #a63d4b;
+  --high-soft: #fae9ea;
+  --high-line: #eecacd;
+  --low: #855508;
+  --low-soft: #faf0da;
+  --low-line: #ecd8a9;
+  --unknown: #566a72;
+  --unknown-soft: #ecf1f3;
+  --unknown-line: #d3dee1;
+
+  /* What moved a score. A pair that colour-blind readers can tell apart. */
+  --raised: #c9571b;
+  --lowered: #2a78d6;
+
+  --lift: 0 18px 40px -22px rgb(12 74 71 / 0.35);
+  --overlay: 0 30px 80px -24px rgb(10 50 48 / 0.45);
+
+  /* Motion: a critically damped spring sampled into linear(). */
+  --spring: linear(0, 0.022, 0.0759, 0.148, 0.2287, 0.3116, 0.3925, 0.4688, 0.5391, 0.6027, 0.6594, 0.7094, 0.7531, 0.791, 0.8237, 0.8517, 0.8756, 0.8959, 0.913, 0.9275, 0.9397, 0.9499, 0.9585, 0.9656, 0.9716, 0.9765, 0.9806, 0.984, 0.9869, 0.9892, 0.9911, 1);
+}
+
+.dark {
+  --primary: #7dd3c6;
+  --primary-dark: #a5e3d9;
+  --primary-light: #4fb3a7;
+  --primary-ink: #a9e4da;
+  --primary-soft: #1a4542;
+  --primary-line: #2c5f5a;
+  --on-primary: #05302d;
+
+  --deep: #14504c;
+  --deep-soft: #1d625d;
+  --on-deep: #f0faf8;
+  --on-deep-soft: #b5d5cf;
+
+  --sky: #1b3a4c;
+  --sky-ink: #b9d8ee;
+
+  --ink: #eaf4f1;
+  --ink-soft: #c6d8d4;
+  --muted: #a3bab5;
+  --faint: #8ea6a1;
+  --line: #244341;
+  --line-strong: #6a8a86;
+  --line-soft: #1d3937;
+  --surface: #122e2c;
+  --surface-elevated: #173835;
+  --canvas: #0b2020;
+  --sunken: #193835;
+
+  --normal: #8bd19c;
+  --normal-soft: #1b4029;
+  --normal-line: #2f5e3e;
+  --high: #f2a3ab;
+  --high-soft: #46262c;
+  --high-line: #6a3a42;
+  --low: #eac275;
+  --low-soft: #423519;
+  --low-line: #64522b;
+  --unknown: #a7bac1;
+  --unknown-soft: #22383c;
+  --unknown-line: #3a5358;
+
+  --raised: #e07b3f;
+  --lowered: #3d8fd9;
+
+  --lift: 0 18px 40px -22px rgb(0 0 0 / 0.7);
+  --overlay: 0 30px 80px -24px rgb(0 0 0 / 0.8);
+}
+
+@theme {
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible Next', 'Segoe UI', system-ui, sans-serif;
+
+  /* One step larger than the framework default: this is read by patients, not developers. */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.55;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.55;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.4;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 1.875rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 2.375rem;
+  --text-3xl--line-height: 1.12;
+  --text-4xl: 3rem;
+  --text-4xl--line-height: 1.06;
+
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 24px;
+  --radius-3xl: 32px;
+
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-line: var(--primary-line);
+  --color-on-primary: var(--on-primary);
+  --color-deep: var(--deep);
+  --color-deep-soft: var(--deep-soft);
+  --color-on-deep: var(--on-deep);
+  --color-on-deep-soft: var(--on-deep-soft);
+  --color-sky: var(--sky);
+  --color-sky-ink: var(--sky-ink);
+
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-soft: var(--line-soft);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-canvas: var(--canvas);
+  --color-sunken: var(--sunken);
+
+  --color-normal: var(--normal);
+  --color-normal-soft: var(--normal-soft);
+  --color-normal-line: var(--normal-line);
+  --color-high: var(--high);
+  --color-high-soft: var(--high-soft);
+  --color-high-line: var(--high-line);
+  --color-low: var(--low);
+  --color-low-soft: var(--low-soft);
+  --color-low-line: var(--low-line);
+  --color-unknown: var(--unknown);
+  --color-unknown-soft: var(--unknown-soft);
+  --color-unknown-line: var(--unknown-line);
+
+  --color-raised: var(--raised);
+  --color-lowered: var(--lowered);
+
+  --shadow-lift: var(--lift);
+  --shadow-overlay: var(--overlay);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    color-scheme: light;
+  }
+  html.dark { color-scheme: dark; }
+
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  option { background: var(--surface-elevated); color: var(--ink); }
+
+  h1, h2, h3, h4 {
+    @apply text-ink;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  h1 { letter-spacing: -0.025em; }
+  h2 { letter-spacing: -0.015em; }
+  h3, h4 { letter-spacing: -0.008em; }
+
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  :focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  ::selection { background: var(--primary-soft); color: var(--primary-ink); }
+}
+
+@layer components {
+  .panel {
+    background: var(--surface);
+    border-radius: var(--radius-2xl);
+  }
+
+  .panel-header {
+    @apply flex flex-wrap items-start justify-between gap-x-4 gap-y-2 px-5 pt-5 pb-3 sm:px-7 sm:pt-6;
+  }
+
+  .overlay {
+    background: var(--surface-elevated);
+    box-shadow: var(--overlay);
+  }
+
+  .pressable {
+    transition: transform 420ms var(--spring), background-color 160ms ease,
+                border-color 160ms ease, color 160ms ease, opacity 160ms ease;
+  }
+  .pressable:active:not(:disabled) {
+    transform: scale(0.98);
+    transition-duration: 80ms;
+  }
+
+  /* A field label or small caption. */
+  .eyebrow { @apply text-xs text-muted; }
+
+  /* A text link that is clearly a link without shouting. */
+  .link {
+    @apply font-semibold text-primary-ink;
+    text-decoration: underline;
+    text-decoration-color: var(--primary-line);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 160ms ease;
+  }
+  .link:hover { text-decoration-color: currentColor; }
+
+  .field-input {
+    @apply w-full px-4 py-2.5 text-sm text-ink placeholder:text-faint;
+    background: var(--sunken);
+    border: 1.5px solid var(--line-strong);
+    border-radius: var(--radius-lg);
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+  .field-input:hover:not(:disabled):not(:focus) { border-color: var(--muted); }
+  .field-input:focus {
+    outline: 3px solid var(--primary-line);
+    outline-offset: 0;
+    border-color: var(--primary);
+    background: var(--surface);
+  }
+  .field-input:disabled {
+    @apply cursor-not-allowed text-muted;
+    border-color: transparent;
+  }
+  .field-input[aria-invalid="true"] { border-color: var(--high); }
+
+  select.field-input {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23688480' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+    text-overflow: ellipsis;
+  }
+
+  /* The soft stage behind the 3D report on the entry pages. */
+  .stage { background: linear-gradient(165deg, #d3e8e3 0%, #dce9f4 100%); }
+  .dark .stage { background: linear-gradient(165deg, #143f3c 0%, #183547 100%); }
+}
+
+@layer utilities {
+  .scroll-x {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .scroll-x::-webkit-scrollbar { display: none; }
+
+  .animate-in { animation: rise 0.5s var(--spring) both; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  /* Dialogs are a bottom sheet on phones and a centred dialog on larger screens. */
+  .scrim-in  { animation: scrim-in 240ms ease-out both; }
+  .scrim-out { animation: scrim-out 180ms ease-in both; }
+  .sheet-in  { animation: sheet-in 480ms var(--spring) both; }
+  .sheet-out { animation: sheet-out 200ms cubic-bezier(0.4, 0, 1, 1) both; }
+  @keyframes scrim-in  { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes scrim-out { from { opacity: 1; } to { opacity: 0; } }
+  @keyframes sheet-in {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @keyframes sheet-out {
+    from { opacity: 1; transform: none; }
+    to   { opacity: 0; transform: translateY(24px); }
+  }
+  @keyframes fade-only { from { opacity: 0; } to { opacity: 1; } }
+
+  .shimmer { animation: breathe 1.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { opacity: 0.45; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-in, .sheet-in { animation: fade-only 150ms ease-out both; }
+    .sheet-out { animation: scrim-out 120ms ease-in both; }
+    .shimmer { animation: none; }
+    .pressable:active:not(:disabled) { transform: none; }
+  }
+
+  @media (prefers-contrast: more) {
+    :root { --line: #758f89; --line-strong: #4c6562; --muted: #33504d; }
+    .dark { --line: #5c7b77; --line-strong: #a3bab5; --muted: #c6d8d4; }
+    .panel { border: 1px solid var(--line-strong); }
+  }
+
+  @media print {
+    body { background: white !important; color: black !important; }
+    nav, header, button, .print\:hidden { display: none !important; }
+    .panel { break-inside: avoid; }
+  }
+}
+
+/* Touch: at least 44px on a coarse pointer. */
+@media (pointer: coarse) {
+  .pressable { min-height: 44px; }
+}

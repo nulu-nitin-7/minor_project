@@ -1,0 +1,11 @@
+﻿question,answer,what the website asks,the answer in words
+male,1,What is your sex?,Male
+jitter,2.9612,Jitter: how much the pitch trembles,2.9612 %
+shimmer,0.0783,Shimmer: how much the loudness trembles,0.0783
+ppe,0.4143,PPE: how unsteady the pitch is,0.4143
+rpde,0.4099,RPDE: how irregular the vibration is,0.4099
+hnr,64.9923,HNR: clear tone compared with breathy noise,64.9923 dB
+gne,0.9583,GNE: how clean the voice source is,0.9583
+dfa,0.5026,DFA: the pattern of the breath noise,0.5026
+mfcc,1.231,"MFCC: the shape of the sound, average",1.231
+delta,1.2342,"Delta: how that shape changes, average",1.2342

@@ -1,0 +1,11 @@
+﻿question,answer,what the website asks,the answer in words
+sc,0.5,Creatinine,0.5 mg/dL
+hemo,15,Haemoglobin,15 g/dL
+bgr,81,"Blood glucose, at any time of day",81 mg/dL
+al,0,Protein (albumin) in urine,None
+sg,1.025,Specific gravity of urine,1.025
+bp,80,"Blood pressure, lower number",80 mmHg
+htn,0,Do you have high blood pressure?,No
+dm,0,Do you have diabetes?,No
+appet,0,Is your appetite poor?,No
+pe,0,Are your feet or ankles swollen?,No

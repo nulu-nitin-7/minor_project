@@ -1,0 +1,193 @@
+{
+  "id": "kidney",
+  "algorithm": "Logistic regression",
+  "source": {
+    "title": "Chronic kidney disease data",
+    "link": "https://doi.org/10.24432/C5G020",
+    "licence": "CC BY 4.0"
+  },
+  "test": {
+    "people": 80,
+    "correct": 80,
+    "accuracy": 1.0,
+    "with": 50,
+    "found": 50,
+    "without": 30,
+    "cleared": 30,
+    "auc": 1.0
+  },
+  "repeated": {
+    "accuracy": 0.9972,
+    "found": 0.9956,
+    "cleared": 1.0,
+    "AUC": 1.0,
+    "rounds": 100
+  },
+  "average": 0.6004,
+  "trainedOn": 320,
+  "questions": [
+    "sc",
+    "hemo",
+    "bgr",
+    "bp",
+    "sg",
+    "al",
+    "htn",
+    "dm",
+    "appet",
+    "pe"
+  ],
+  "ranges": {
+    "sc": [
+      0.4,
+      76.0
+    ],
+    "hemo": [
+      3.1,
+      17.8
+    ],
+    "bgr": [
+      22.0,
+      490.0
+    ],
+    "bp": [
+      50.0,
+      180.0
+    ],
+    "sg": [
+      1.005,
+      1.025
+    ],
+    "al": [
+      0.0,
+      5.0
+    ],
+    "htn": [
+      0.0,
+      1.0
+    ],
+    "dm": [
+      0.0,
+      1.0
+    ],
+    "appet": [
+      0.0,
+      1.0
+    ],
+    "pe": [
+      0.0,
+      1.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "sc": 5.1,
+    "hemo": 13.7,
+    "bgr": 2.5,
+    "bp": 1.4,
+    "sg": 10.6,
+    "al": 6.4,
+    "htn": 2.3,
+    "dm": 4.6,
+    "appet": 2.8,
+    "pe": 0.5
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "sc": 13.5,
+        "hemo": 8.8,
+        "bgr": 172.0,
+        "bp": 90.0,
+        "sg": 1.01,
+        "al": 4.0,
+        "htn": 1.0,
+        "dm": 1.0,
+        "appet": 0.0,
+        "pe": 1.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "sc": 1.6,
+        "hemo": null,
+        "bgr": 93.0,
+        "bp": 100.0,
+        "sg": 1.015,
+        "al": 2.0,
+        "htn": 0.0,
+        "dm": 0.0,
+        "appet": 1.0,
+        "pe": 0.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 1.0,
+      "answers": {
+        "sc": 2.2,
+        "hemo": 12.6,
+        "bgr": 323.0,
+        "bp": 90.0,
+        "sg": 1.025,
+        "al": 1.0,
+        "htn": 0.0,
+        "dm": 1.0,
+        "appet": 1.0,
+        "pe": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0002,
+      "answers": {
+        "sc": 0.5,
+        "hemo": 15.0,
+        "bgr": 95.0,
+        "bp": 60.0,
+        "sg": 1.02,
+        "al": 0.0,
+        "htn": 0.0,
+        "dm": 0.0,
+        "appet": 0.0,
+        "pe": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0,
+      "answers": {
+        "sc": 0.5,
+        "hemo": 15.0,
+        "bgr": 81.0,
+        "bp": 80.0,
+        "sg": 1.025,
+        "al": 0.0,
+        "htn": 0.0,
+        "dm": 0.0,
+        "appet": 0.0,
+        "pe": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0001,
+      "answers": {
+        "sc": 1.1,
+        "hemo": 15.8,
+        "bgr": 131.0,
+        "bp": 80.0,
+        "sg": 1.025,
+        "al": 0.0,
+        "htn": 0.0,
+        "dm": 0.0,
+        "appet": 0.0,
+        "pe": 0.0
+      }
+    }
+  ]
+}

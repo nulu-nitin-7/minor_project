@@ -1,0 +1,79 @@
+# Node
+node_modules/
+.pnp
+.pnp.js
+coverage/
+.next/
+out/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+.env.*
+*.env
+# ...but the templates ARE documentation and must be committed.
+!.env.example
+!**/.env.example
+!**/.env.prod.example
+
+# General
+.DS_Store
+*.log
+
+# Uploaded medical documents (local storage driver) - never commit patient files
+backend/storage/
+backend/uploads/
+
+# Build output
+backend/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Setup / verification artefacts
+scripts/setup-log.txt
+
+# Private Python and Tesseract for the AI service
+ai-service/.venv/
+ai-service/.python312/
+ai-service/.tesseract/
+
+# Project-local PostgreSQL cluster (created by scripts/setup-database.ps1)
+.local-postgres/
+START-DB.bat
+STOP-DB.bat
+scripts/database-log.txt
+scripts/disk-report.txt
+scripts/diagnostics.txt
+scripts/*.log
+
+# Editor state - machine-specific, not part of the project.
+.vscode/
+.idea/
+*.swp
+
+# Local run artefacts the wildcards above miss by name.
+scripts/setup-log-copy.txt
+scripts/git-audit.txt
+
+# Test output
+frontend/test-results/
+frontend/playwright-report/
+
+# Local tooling and machine-specific launchers
+skills-lock.json
+scripts/start-db-hidden.vbs
+
+# Training data that the notebooks download again when it is missing
+model-training/data/chest-x-ray/
+model-training/data/depression-anxiety/
+*.part

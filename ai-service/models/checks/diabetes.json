@@ -1,0 +1,229 @@
+{
+  "id": "diabetes",
+  "algorithm": "Support vector machine",
+  "source": {
+    "title": "Early stage diabetes risk data, Sylhet Diabetes Hospital",
+    "link": "https://doi.org/10.24432/C5VG8H",
+    "licence": "CC BY 4.0"
+  },
+  "test": {
+    "people": 51,
+    "correct": 44,
+    "accuracy": 0.8627,
+    "with": 35,
+    "found": 30,
+    "without": 16,
+    "cleared": 14,
+    "auc": 0.917
+  },
+  "repeated": {
+    "accuracy": 0.8978,
+    "found": 0.9386,
+    "cleared": 0.8069,
+    "AUC": 0.9505,
+    "rounds": 100
+  },
+  "average": 0.719,
+  "trainedOn": 200,
+  "questions": [
+    "age",
+    "urinates_often",
+    "very_thirsty",
+    "sudden_weight_loss",
+    "weakness",
+    "very_hungry",
+    "thrush",
+    "blurred_vision",
+    "irritability",
+    "partial_weakness",
+    "muscle_stiffness",
+    "hair_loss",
+    "obesity"
+  ],
+  "ranges": {
+    "age": [
+      16.0,
+      90.0
+    ],
+    "urinates_often": [
+      0.0,
+      1.0
+    ],
+    "very_thirsty": [
+      0.0,
+      1.0
+    ],
+    "sudden_weight_loss": [
+      0.0,
+      1.0
+    ],
+    "weakness": [
+      0.0,
+      1.0
+    ],
+    "very_hungry": [
+      0.0,
+      1.0
+    ],
+    "thrush": [
+      0.0,
+      1.0
+    ],
+    "blurred_vision": [
+      0.0,
+      1.0
+    ],
+    "irritability": [
+      0.0,
+      1.0
+    ],
+    "partial_weakness": [
+      0.0,
+      1.0
+    ],
+    "muscle_stiffness": [
+      0.0,
+      1.0
+    ],
+    "hair_loss": [
+      0.0,
+      1.0
+    ],
+    "obesity": [
+      0.0,
+      1.0
+    ]
+  },
+  "cutoff": 0.5,
+  "influence": {
+    "age": 3.5,
+    "urinates_often": 14.0,
+    "very_thirsty": 8.1,
+    "sudden_weight_loss": 2.9,
+    "weakness": 1.8,
+    "very_hungry": 3.9,
+    "thrush": 2.7,
+    "blurred_vision": 5.1,
+    "irritability": 4.2,
+    "partial_weakness": 2.4,
+    "muscle_stiffness": 3.6,
+    "hair_loss": 5.0,
+    "obesity": 3.0
+  },
+  "samples": [
+    {
+      "hasCondition": true,
+      "score": 0.9862,
+      "answers": {
+        "age": 39.0,
+        "urinates_often": 1.0,
+        "very_thirsty": 1.0,
+        "sudden_weight_loss": 1.0,
+        "weakness": 0.0,
+        "very_hungry": 1.0,
+        "thrush": 0.0,
+        "blurred_vision": 0.0,
+        "irritability": 0.0,
+        "partial_weakness": 1.0,
+        "muscle_stiffness": 0.0,
+        "hair_loss": 0.0,
+        "obesity": 0.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.9491,
+      "answers": {
+        "age": 40.0,
+        "urinates_often": 1.0,
+        "very_thirsty": 1.0,
+        "sudden_weight_loss": 1.0,
+        "weakness": 1.0,
+        "very_hungry": 0.0,
+        "thrush": 0.0,
+        "blurred_vision": 1.0,
+        "irritability": 0.0,
+        "partial_weakness": 1.0,
+        "muscle_stiffness": 1.0,
+        "hair_loss": 0.0,
+        "obesity": 0.0
+      }
+    },
+    {
+      "hasCondition": true,
+      "score": 0.9781,
+      "answers": {
+        "age": 45.0,
+        "urinates_often": 0.0,
+        "very_thirsty": 0.0,
+        "sudden_weight_loss": 0.0,
+        "weakness": 0.0,
+        "very_hungry": 0.0,
+        "thrush": 0.0,
+        "blurred_vision": 1.0,
+        "irritability": 0.0,
+        "partial_weakness": 1.0,
+        "muscle_stiffness": 0.0,
+        "hair_loss": 0.0,
+        "obesity": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.0333,
+      "answers": {
+        "age": 28.0,
+        "urinates_often": 0.0,
+        "very_thirsty": 0.0,
+        "sudden_weight_loss": 1.0,
+        "weakness": 0.0,
+        "very_hungry": 0.0,
+        "thrush": 0.0,
+        "blurred_vision": 0.0,
+        "irritability": 0.0,
+        "partial_weakness": 0.0,
+        "muscle_stiffness": 0.0,
+        "hair_loss": 0.0,
+        "obesity": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.3044,
+      "answers": {
+        "age": 35.0,
+        "urinates_often": 0.0,
+        "very_thirsty": 0.0,
+        "sudden_weight_loss": 1.0,
+        "weakness": 1.0,
+        "very_hungry": 0.0,
+        "thrush": 1.0,
+        "blurred_vision": 0.0,
+        "irritability": 0.0,
+        "partial_weakness": 0.0,
+        "muscle_stiffness": 0.0,
+        "hair_loss": 0.0,
+        "obesity": 0.0
+      }
+    },
+    {
+      "hasCondition": false,
+      "score": 0.4597,
+      "answers": {
+        "age": 40.0,
+        "urinates_often": 0.0,
+        "very_thirsty": 0.0,
+        "sudden_weight_loss": 1.0,
+        "weakness": 0.0,
+        "very_hungry": 0.0,
+        "thrush": 0.0,
+        "blurred_vision": 0.0,
+        "irritability": 0.0,
+        "partial_weakness": 0.0,
+        "muscle_stiffness": 0.0,
+        "hair_loss": 0.0,
+        "obesity": 1.0
+      }
+    }
+  ]
+}
